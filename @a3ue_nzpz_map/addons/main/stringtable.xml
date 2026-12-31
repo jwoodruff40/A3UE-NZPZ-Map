@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="A3UE_NZPZ">
+    <Package name="Main">
+        <Key ID="STR_A3UE_NZPZ_Main_Extender_Author">
+            <Original>Xestiny, Creep'nCrunch</Original>
+        </Key>
+        <Key ID="STR_A3UE_NZPZ_Main_Extender_AuthorUrl">
+            <Original>https://github.com/jwoodruff40/A3UE-NZPZ-Map</Original>
+        </Key>
+    </Package>
+</Project>

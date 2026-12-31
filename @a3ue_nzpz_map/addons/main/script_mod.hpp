@@ -1,14 +1,14 @@
 // COMPONENT should be defined in the script_component.hpp and included BEFORE this hpp
 
 #define MAINPREFIX z
-#define PREFIX a3uebet
+#define PREFIX a3ue_nzpz
 
 #include "script_version.hpp"
 
 #define VERSION MAJOR.MINOR
 #define VERSION_AR MAJOR,MINOR,PATCHLVL,BUILD
 
-#define A3UEBET_TAG A3UEBET
+#define A3UE_NZPZ_TAG A3UE_NZPZ
 
 // MINIMAL Arma version required version for the Mod. Components can specify others..
 #define REQUIRED_VERSION 2.22
@@ -26,10 +26,10 @@
  * notice dialog, keep these numbers up to date to A3U's current MAJOR.MINOR version.
  */
 #define A3A_COMPAT_MAJOR 12
-#define A3A_COMPAT_MINOR 0
+#define A3A_COMPAT_MINOR 4
 
 #ifdef COMPONENT_BEAUTIFIED
-    #define COMPONENT_NAME QUOTE(a3uebet - COMPONENT_BEAUTIFIED)
+    #define COMPONENT_NAME QUOTE(a3ue_nzpz - COMPONENT_BEAUTIFIED)
 #else
-    #define COMPONENT_NAME QUOTE(a3uebet - COMPONENT)
+    #define COMPONENT_NAME QUOTE(a3ue_nzpz - COMPONENT)
 #endif

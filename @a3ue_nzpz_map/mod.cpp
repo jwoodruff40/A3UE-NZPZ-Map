@@ -1,0 +1,14 @@
+name = "[A3UE] Southern Zagoria";
+picture = "a3ue_nzpz_map.paa";
+actionName = "Website";
+action = "https://github.com/jwoodruff40/A3UE-NZPZ-Map";
+description = "[A3UE] Southern Zagoria v1.0.0";
+logo = "a3ue_nzpz_map.paa";
+logoOver = "a3ue_nzpz_map.paa";
+tooltip = "[A3UE] Southern Zagoria";
+tooltipOwned = "[A3UE] Southern Zagoria Owned";
+overview = "It's a map for Antistasi Ultimate set in Southern Zagoria.";
+author = "Xestiny";
+overviewPicture = "a3ue_nzpz_map.paa";
+overviewText = "[A3UE] Southern Zagoria overviewText";
+overviewFootnote = "<br /><br /><t color='#999999'>This content is under Arma Public License Share Alike (APL-SA) License.<br />Press <t /><t color='#19d3ff'>Left Shift + P<t /><t color='#999999'> to open the store page for more information.<t />";

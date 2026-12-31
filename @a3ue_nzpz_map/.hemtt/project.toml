@@ -1,11 +1,11 @@
-name = "[A3UE] Blank Extender Template"
-author = "Antistasi Ultimate Dev Team"
-prefix = "a3uebet"
+name = "[A3UE] Southern Zagoria"
+author = "Xestiny, Creep'nCrunch"
+prefix = "a3ue_nzpz"
 mainprefix = "z"
 
 [files]
 include = [
-    "a3uebet.paa",
+    "a3ue_nzpz_map.paa",
     "LICENSE",
     "README.md",
     "mod.cpp"
