@@ -6,7 +6,7 @@ class CfgPatches {
         units[] = {};
         weapons[] = {};
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {"A3A_ultimate"};
+        requiredAddons[] = {"A3A_ultimate", "NF2_maps", "NZ_PrivateZagoria"};
         author = CSTRING(Extender_Author);
         authors[] = {};
         authorUrl = CSTRING(Extender_AuthorUrl);
